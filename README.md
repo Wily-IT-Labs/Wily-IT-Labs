@@ -51,47 +51,17 @@ where I can apply my technical knowledge and continue growing professionally.
 
 ## Featured Projects
 
-### 🖥️ Windows 11 Administration & Troubleshooting
-- Local user and group management
-- Network connectivity troubleshooting
-- File sharing and NTFS permissions
-- Disk management and network drive mapping
+Explore my hands-on IT labs, technical documentation,
+and troubleshooting scenarios.
 
-### 🏢 Active Directory & Windows Server
-- Domain controller deployment
-- Organizational units and security groups
-- DNS and DHCP configuration
-- Group Policy implementation
-- Delegation of administrative permissions
-- PowerShell user management
-
-### ☁️ Microsoft 365 Administration
-- User and license management
-- Exchange Online administration
-- SharePoint permissions
-- OneDrive and Teams administration
-
-### 🔐 Microsoft Entra ID
-- Identity lifecycle management
-- Multi-factor authentication
-- Conditional Access policies in report-only mode
-- Role-based access control
-- Administrative units and delegated administration
-- Self-service password reset
-
-### 💻 Microsoft Intune
-- Windows device enrollment
-- Application deployment configuration
-- Device compliance policies
-- Configuration profiles
-- Removable storage restrictions
-- Endpoint security fundamentals
-
-### 🛡️ Windows Security
-- Microsoft Defender Antivirus
-- Windows Defender Firewall
-- BitLocker encryption
-- User Account Control
+| Project | Technologies & Skills |
+|---|---|
+| 🏢 [Active Directory Administration](https://github.com/Wily-IT-Labs/Active-Directory-Administration) | Windows Server, GPO, NTFS, PowerShell |
+| 🔐 [Microsoft Entra ID](https://github.com/Wily-IT-Labs/Microsoft-Entra-ID) | IAM, MFA, RBAC, Conditional Access |
+| ☁️ [Microsoft 365 Administration](https://github.com/Wily-IT-Labs/Microsoft-365-Administration) | Exchange, SharePoint, Teams, OneDrive |
+| 💻 [Microsoft Intune](https://github.com/Wily-IT-Labs/Microsoft-Intune) | MDM, Compliance, Endpoint Management |
+| 🛠️ [Windows 11 Troubleshooting](https://github.com/Wily-IT-Labs/Windows-11-Troubleshooting) | DNS, Networking, Diagnostics |
+| 🛡️ [Windows Security](https://github.com/Wily-IT-Labs/Windows-Security) | Defender, Firewall, BitLocker |
 
 ---
 
